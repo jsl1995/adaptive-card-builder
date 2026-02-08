@@ -22,7 +22,7 @@ A Chrome extension for visually building [Adaptive Cards](https://adaptivecards.
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/adaptive-card-builder.git
+   git clone https://github.com/jsl1995/adaptive-card-builder.git
    ```
 
 2. Open Chrome and navigate to `chrome://extensions/`
